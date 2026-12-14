@@ -107,7 +107,11 @@ export function Hero({ t }: { t: Dict }) {
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/75 via-black/25 to-black/40" />
       <div className="mx-auto w-full max-w-6xl px-4 pb-14 sm:px-6 sm:pb-20">
         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-white/85 sm:text-sm">{t.hero.eyebrow}</p>
-        <h1 className="mt-3 font-serif text-5xl font-semibold leading-none sm:text-7xl">Villa Gemini</h1>
+        {/* The second line tells search engines what and where the place is, not just its name. */}
+        <h1 className="mt-3 font-serif font-semibold">
+          <span className="block text-5xl leading-none sm:text-7xl">Villa Gemini</span>{" "}
+          <span className="mt-3 block text-2xl leading-tight sm:text-4xl">{t.hero.headline}</span>
+        </h1>
         <p className="mt-5 max-w-xl text-base leading-relaxed text-white/90 sm:text-lg">{t.hero.tagline}</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a

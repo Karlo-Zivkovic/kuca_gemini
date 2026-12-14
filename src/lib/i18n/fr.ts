@@ -22,6 +22,7 @@ const fr: Dict = {
   },
   hero: {
     eyebrow: "Selca · île de Brač · Croatie",
+    headline: "Villa avec piscine sur l'île de Brač",
     tagline:
       "Une villa familiale en pierre avec piscine privée, jacuzzi et grand jardin clôturé. De la place pour 14 personnes, pour que tout le groupe puisse séjourner ensemble.",
     ctaAvailability: "Voir les disponibilités",

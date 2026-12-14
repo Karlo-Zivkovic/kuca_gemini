@@ -176,12 +176,7 @@ function JsonLd({ t, lang }: { t: Dict; lang: Locale }) {
         { "@type": "LocationFeatureSpecification", name: "internetType", value: "Free" },
       ],
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: site.reviews.vrbo.score,
-      bestRating: site.reviews.vrbo.outOf,
-      ratingCount: site.reviews.vrbo.count,
-    },
+    // No aggregateRating: Google doesn't allow ratings taken from other websites (Vrbo, Airbnb) here.
   };
   return (
     <script

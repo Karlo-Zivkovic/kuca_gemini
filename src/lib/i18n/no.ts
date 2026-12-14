@@ -23,6 +23,7 @@ const no: Dict = {
   },
   hero: {
     eyebrow: "Selca · øya Brač · Kroatia",
+    headline: "Villa med basseng på øya Brač",
     tagline:
       "En familiedrevet steinvilla med privat basseng, boblebad og stor inngjerdet hage. Plass til 14 personer, så hele gruppen kan bo sammen.",
     ctaAvailability: "Se ledighet",

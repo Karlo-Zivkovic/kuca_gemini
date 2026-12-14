@@ -22,6 +22,7 @@ const pl: Dict = {
   },
   hero: {
     eyebrow: "Selca · wyspa Brač · Chorwacja",
+    headline: "Willa z basenem na wyspie Brač",
     tagline:
       "Rodzinna kamienna willa z prywatnym basenem, jacuzzi i dużym ogrodzonym ogrodem. Miejsce dla 14 osób, więc cała grupa może mieszkać razem.",
     ctaAvailability: "Sprawdź dostępność",

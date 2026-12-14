@@ -34,7 +34,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     alternates: {
       canonical: `/${lang}`,
       languages: Object.fromEntries([
-        ...locales.map((l) => [localeTag[l], `/${l}`]),
+        // Language only, no region: "de" also covers Austria and Switzerland. Keep in step with sitemap.ts.
+        ...locales.map((l) => [l, `/${l}`]),
         ["x-default", "/en"],
       ]),
     },

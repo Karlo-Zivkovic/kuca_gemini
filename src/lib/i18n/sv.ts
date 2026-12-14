@@ -22,6 +22,7 @@ const sv: Dict = {
   },
   hero: {
     eyebrow: "Selca · ön Brač · Kroatien",
+    headline: "Villa med pool på ön Brač",
     tagline:
       "En familjeägd stenvilla med privat pool, bubbelpool och stor inhägnad trädgård. Plats för 14 personer, så att hela gruppen kan bo tillsammans.",
     ctaAvailability: "Se tillgänglighet",

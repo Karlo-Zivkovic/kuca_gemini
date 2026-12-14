@@ -22,6 +22,7 @@ const de: Dict = {
   },
   hero: {
     eyebrow: "Selca · Insel Brač · Kroatien",
+    headline: "Villa mit Pool auf der Insel Brač",
     tagline:
       "Eine familiengeführte Steinvilla mit privatem Pool, Whirlpool und großem eingezäuntem Garten. Platz für 14 Personen, damit die ganze Gruppe zusammen wohnen kann.",
     ctaAvailability: "Verfügbarkeit prüfen",

@@ -22,6 +22,7 @@ const hr: Dict = {
   },
   hero: {
     eyebrow: "Selca · otok Brač · Hrvatska",
+    headline: "Vila s bazenom na otoku Braču",
     tagline:
       "Obiteljska kamena vila s privatnim bazenom, jacuzzijem i velikim ograđenim vrtom. Ima mjesta za 14 osoba, tako da cijelo društvo može boraviti zajedno.",
     ctaAvailability: "Provjeri dostupnost",

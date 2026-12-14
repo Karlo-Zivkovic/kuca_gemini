@@ -22,6 +22,7 @@ const cs: Dict = {
   },
   hero: {
     eyebrow: "Selca · ostrov Brač · Chorvatsko",
+    headline: "Vila s bazénem na ostrově Brač",
     tagline:
       "Rodinná kamenná vila se soukromým bazénem, vířivkou a velkou oplocenou zahradou. Místo pro 14 osob, takže celá skupina může bydlet spolu.",
     ctaAvailability: "Zjistit dostupnost",

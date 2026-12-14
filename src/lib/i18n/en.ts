@@ -22,6 +22,7 @@ const en = {
   },
   hero: {
     eyebrow: "Selca · Island of Brač · Croatia",
+    headline: "Villa with pool on the island of Brač",
     tagline:
       "A family-run stone villa with a private pool, hot tub and a big fenced garden. Room for 14 people, so the whole group can stay together.",
     ctaAvailability: "Check availability",
